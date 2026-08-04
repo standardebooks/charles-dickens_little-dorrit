@@ -57,7 +57,7 @@
 		<meta property="schema:genre">Fiction</meta>
 		<meta id="collection-1" property="belongs-to-collection">Encyclopædia Britannica’s Great Books of the Western World</meta>
 		<meta property="collection-type" refines="#collection-1">set</meta>
-		<dc:abstract>After returning home from a long period spent working in China, a man tries to assist a family forced to live in a debtor’s prison.</dc:abstract>
+		<meta property="schema:abstract">After returning home from a long period spent working in China, a man tries to assist a family forced to live in a debtor’s prison.</meta>
 		<dc:description>
 			&lt;p&gt;&lt;i&gt;Little Dorrit&lt;/i&gt;, like many of &lt;a href="https://standardebooks.org/ebooks/charles-dickens"&gt;Charles Dickens’&lt;/a&gt; novels, was originally published in serial form over a period of about 18 months, before appearing in book form in 1857.&lt;/p&gt;
 			&lt;p&gt;The novel focuses on the experiences of its protagonist Arthur Clenham, who has spent some twenty years in China helping his father run the family business there. After his father dies, Arthur returns home to London. His mother gives him little in the way of welcome. She is a cold, bitter woman who has brought Arthur up under a strict religious regime concentrating on the punitive aspects of the Old Testament. Despite this upbringing, or perhaps in reaction to it, Arthur is a kind, considerate man. He is intrigued by a slight young woman he encounters working as a part-time seamstress for his mother, whom his mother calls simply “Little Dorrit.” Arthur senses some mystery about her mother’s employment of Little Dorrit, and proceeds to investigate.&lt;/p&gt;
