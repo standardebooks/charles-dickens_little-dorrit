@@ -31,27 +31,27 @@
 		<dc:title id="title">Little Dorrit</dc:title>
 		<meta property="file-as" refines="#title">Little Dorrit</meta>
 		<dc:subject id="subject-1">London (England)--Fiction</dc:subject>
-		<dc:subject id="subject-2">Inheritance and succession--Fiction</dc:subject>
-		<dc:subject id="subject-3">Love stories</dc:subject>
-		<dc:subject id="subject-4">Domestic fiction</dc:subject>
-		<dc:subject id="subject-5">Fathers and daughters--Fiction</dc:subject>
-		<dc:subject id="subject-6">Children of prisoners--Fiction</dc:subject>
-		<dc:subject id="subject-7">Marshalsea Prison (Southwark, London, England)--Fiction</dc:subject>
-		<dc:subject id="subject-8">Debt, Imprisonment for--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008106611</meta>
+		<dc:subject id="subject-2">Inheritance and succession--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008104235</meta>
+		<dc:subject id="subject-3">Love stories</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">Unknown</meta>
+		<dc:subject id="subject-4">Domestic fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh86004353</meta>
+		<dc:subject id="subject-5">Fathers and daughters--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008103515</meta>
+		<dc:subject id="subject-6">Children of prisoners--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008100495</meta>
+		<dc:subject id="subject-7">Marshalsea Prison (Southwark, London, England)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">Unknown</meta>
+		<dc:subject id="subject-8">Debt, Imprisonment for--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">sh2009122931</meta>
 		<meta property="schema:genre">Fiction</meta>
